@@ -195,6 +195,6 @@ Byte Position | Type | Field
 37-45 | int64 | Close Price
 45-53 | int64 | Volume
 
-# stats & price ticker Rest Endpoint
+## Stats & price ticker | Rest Endpoint
 > `https://alpha.tradesprite.com/hydrasocket/v2/ticker`
 
