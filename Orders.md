@@ -1,10 +1,15 @@
 # Orders APIs
 
-## Create Order
+## Create & Modify Order
 
-#### URL
+#### Create Order URL
 > `POST {{host}}/api/v1/orders`
 
+#### Modify Order URL
+> `PUT {{host}}/api/v1/orders`
+
+> `Note`: Request & Response payload is same for Create & Modify order
+ 
 ##### Request Header
 `X-Authorization-Token`: `{{AUTH_TOKEN}}`
 
