@@ -237,6 +237,9 @@
 
 > `GET {{host}}/api/v1/wallet/details?client_id={CLIENT_ID}&currency={CURRENCY}`
 
+##### Request Headers
+`X-Authorization-Token`: `{{AUTH_TOKEN}}`
+
 ##### Response
 ```json
 {
