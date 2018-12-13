@@ -176,7 +176,7 @@
 
 ##### URL
 
-> `POST https://blitz.tradelab.in/api/v1/wallet`
+> `POST {{host}}/api/v1/wallet`
 
 ##### Request
 
