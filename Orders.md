@@ -46,3 +46,24 @@
 }
 ```
 
+
+## Cancel Order
+
+##### Request
+> `DELETE {{host}}/api/v1/orders/{OMS_ORDER_ID}?client_id={CLIENT_ID}`
+
+##### Request Header
+`X-Authorization-Token`: `{{AUTH_TOKEN}}`
+
+##### Response
+```json
+{
+    "status": "success",
+    "message": "Order cancelled successfully.",
+    "data": {
+        "oms_order_id": {OMS_ORDER_ID}
+    }
+}
+```
+#### Example Request:
+> `DELETE {{host}}/api/v1/orders/14356?client_id=LALIT01`
