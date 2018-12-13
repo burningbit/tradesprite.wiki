@@ -262,6 +262,6 @@
 }
 ```
 
-## Request Example:
+##### Request Example:
 
 > `GET {{host}}/api/v1/wallet/details?client_id=LALIT01&currency=ETH`
