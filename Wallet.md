@@ -205,7 +205,7 @@
 
 ##### URL
 
-> `GET /api/v1/wallet/withdrawal?client_id=LALIT01`
+> `GET {{host}}/api/v1/wallet/withdrawal?client_id=LALIT01`
 
 
 ##### Request Headers
