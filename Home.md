@@ -8,3 +8,4 @@ Welcome to the tradesprite wiki!
 * [Wallets](https://github.com/burningbit/tradesprite/wiki/Wallet)
 * [Websocket & Ticker](https://github.com/burningbit/tradesprite/wiki/Websocket-&-Ticks)
 * [Orders](https://github.com/burningbit/tradesprite/wiki/Orders)
+* [Trades](https://github.com/burningbit/tradesprite/wiki/Trades)
