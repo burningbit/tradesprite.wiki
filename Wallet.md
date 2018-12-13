@@ -2,7 +2,7 @@
 
 ##### URL
 
-> `GET https://blitz.tradelab.in/api/v1/funds?client_id=LALIT01`
+> `GET {{host}}/api/v1/funds?client_id=LALIT01`
 
 ##### Request Headers
 `X-Authorization-Token`: `{{AUTH_TOKEN}}`
