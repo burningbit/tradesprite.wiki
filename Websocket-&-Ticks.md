@@ -196,5 +196,5 @@ Byte Position | Type | Field
 45-53 | int64 | Volume
 
 ## Stats & price ticker | Rest Endpoint
-> `https://alpha.tradesprite.com/hydrasocket/v2/ticker`
+> `GET https://alpha.tradesprite.com/hydrasocket/v2/ticker`
 
