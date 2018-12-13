@@ -2,7 +2,7 @@
 
 ##### URL
 
-> `POST /api/v1/login`
+> `POST {{host}}/api/v1/login`
 
 ##### Request
 
