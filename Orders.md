@@ -72,3 +72,58 @@
 ```
 #### Example Request:
 > `DELETE {{host}}/api/v1/orders/14356?client_id=LALIT01`
+
+## Fetch Orders:
+##### Request
+> `GET {{host}}/api/v1/orders?client_id={CLIENT_ID}&type={TYPE}`
+
+Available Types(Case Sensitive)
+
+| Status    | Description                                                                    |
+|-----------|--------------------------------------------------------------------------------|
+| pending   | All orders which are currently waiting(`active`) to be processed and exist in Order Book |
+| completed | All Orders which are `inactive`, such as `traded`, `cancelled` etc.                  |
+
+##### Request Header
+`X-Authorization-Token`: `{{AUTH_TOKEN}}`
+
+##### Response
+```json
+{
+    "status": "success",
+    "message": "",
+    "data": {
+        "orders": [
+            {
+                "validity": "UNKNOWN_VALIDITY",
+                "user_unique_order_id": 1234,
+                "trigger_price": 0,
+                "trading_symbol": "ADA-CGC",
+                "trade_price": 0,
+                "remaining_quantity": 1,
+                "rejection_reason": "",
+                "quantity": 1,
+                "product": "NRML",
+                "pro_cli": "CLIENT",
+                "price": 0,
+                "order_type": "MARKET",
+                "order_status": "CANORDER",
+                "order_side": "BUY",
+                "order_entry_time": 1544007179491866000,
+                "oms_order_id": 14027,
+                "login_id": "LALIT01",
+                "instrument_token": 1311,
+                "filled_quantity": 0,
+                "exchange_time": 1543997148482825000,
+                "exchange_order_id": "100000000004798",
+                "exchange": "BTC",
+                "disclosed_quantity": 0,
+                "client_id": "{CLIENT_ID}",
+                "average_trade_price": 0
+            }
+        ]
+    }
+}
+```
+##### Example Request:
+> `GET {{host}}/api/v1/orders?client_id=LALIT01&type=completed`
