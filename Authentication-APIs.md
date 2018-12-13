@@ -27,3 +27,5 @@
 	}
 }
 ```
+
+> `Note: These are sample creds, trying to login with these creds is waste of time.`
