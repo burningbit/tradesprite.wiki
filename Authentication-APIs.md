@@ -21,7 +21,7 @@
 	"message": "Login successful.",
 	"data": {
 		"twofa_token": "",
-		"twofa_enabled": False,
+		"twofa_enabled": false,
 		"reset_password": false,
 		"auth_token": "THE_AUTH_TOKEN"
 	}
