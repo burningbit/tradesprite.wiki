@@ -29,11 +29,11 @@
 ```
 
 ##### Order Types
-|  Order Type | DESCRIPTION                                                                                                                                                                             |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MARKET                 | A market order is an order to buy or  sell a security immediately                                                                                                                       |
-| LIMIT                  | A limit order is an order placed with a brokerage to execute a buy or sell transaction at a set number of shares and at a specified limit price or better.                              |
-| SL                     | A stop-loss order (also called a stop order or stop market order) is an order whereby the investor instructs the broker to automatically sell the stock if it drops to a certain price. |
+|  Order Type | Description                                                                                                                                                                             | Misc                                          |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
+| MARKET      | A market order is an order to buy or  sell a security immediately                                                                                                                       | -                                             |
+| LIMIT       | A limit order is an order placed with a brokerage to execute a buy or sell transaction at a set number of shares and at a specified limit price or better.                              | `price` field should be > 0                   |
+| SL          | A stop-loss order (also called a stop order or stop market order) is an order whereby the investor instructs the broker to automatically sell the stock if it drops to a certain price. | `price` & `trigger_price` field should be > 0 |
 
 ##### Response
 ```json
