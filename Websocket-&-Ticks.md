@@ -195,6 +195,8 @@ Byte Position | Type | Field
 37-45 | int64 | Close Price
 45-53 | int64 | Volume
 
-## Stats & price ticker | Rest Endpoint
+## Stats & price ticker | Rest Endpoint `Deprecated`
 > `GET https://alpha.tradesprite.com/hydrasocket/v2/ticker`
 
+## Stats & price ticker | Rest Endpoint
+> `GET https://alpha.tradesprite.com/hydrasocket/v2/ticks`
