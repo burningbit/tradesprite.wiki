@@ -200,3 +200,4 @@ Byte Position | Type | Field
 
 ## Stats & price ticker | HTTP Endpoint
 > `GET https://alpha.tradesprite.com/hydrasocket/v2/ticks`
+This API has all the required values divided by 10^8.
